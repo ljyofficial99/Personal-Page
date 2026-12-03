@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" role="img" aria-label="A route from where the business is now to its objective. One road is closed, and a new route reaches the same destination.">
+          <g stroke="#DCE1E7" stroke-width="1">
+            <path d="M0 95H520M0 190H520M0 285H520M130 0V380M260 0V380M390 0V380"/>
+          </g>
+          <path d="M70 315 C 150 315, 170 235, 245 225" fill="none" stroke="#071D33" stroke-width="4" stroke-linecap="round"/>
+          <path d="M245 225 C 320 215, 330 140, 380 120" fill="none" stroke="#A9B3BF" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
+          <path d="M245 225 C 330 245, 420 230, 438 150 S 440 95, 445 82" fill="none" stroke="#1F5BD6" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 8"/>
+          <g transform="translate(345 152)" stroke="#B4533A" stroke-width="4" stroke-linecap="round"><path d="M-10 -10L10 10M10 -10L-10 10"/></g>
+          <text x="318" y="128" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="16" fill="#8A3A25">Road closed</text>
+          <text x="352" y="268" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#1F5BD6">New route</text>
+          <circle cx="70" cy="315" r="11" fill="#fff" stroke="#071D33" stroke-width="4"/>
+          <text x="40" y="352" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="16" fill="#5A6573">Where the business is now</text>
+          <path d="M445 82V30" stroke="#071D33" stroke-width="3"/>
+          <path d="M445 30H482L472 41L482 52H445Z" fill="#071D33"/>
+          <text x="372" y="18" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#071D33">Business objective</text>
+          <circle cx="245" cy="225" r="6" fill="#071D33"/>
+        </svg>
