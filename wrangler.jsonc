@@ -1,0 +1,14 @@
+// Cloudflare deployment settings for the "aboutme" Worker.
+// Cloudflare runs `npx wrangler deploy`, which first runs the build below
+// (Eleventy: src/ -> _site/) and then publishes the _site/ folder.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aboutme",
+  "compatibility_date": "2026-11-19",
+  "build": {
+    "command": "npm run build"
+  },
+  "assets": {
+    "directory": "./_site"
+  }
+}
